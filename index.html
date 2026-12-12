@@ -3,219 +3,670 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>InSAR Market Research — Landscape &amp; Opportunities (Dec 2026)</title>
+<title>The InSAR market, December 2026</title>
+<meta name="description" content="Market size, structure, players and openings in interferometric SAR ground-motion monitoring.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
 <style>
-  :root{
-    --bg:#0b1020; --panel:#121a33; --panel2:#18223f; --ink:#e7ecf7; --muted:#9aa6c4;
-    --accent:#5ad1c8; --accent2:#8b9cff; --warn:#ffb86b; --line:#26325a;
-  }
-  @media (prefers-color-scheme: light){
-    :root{ --bg:#f6f7fb; --panel:#ffffff; --panel2:#eef1f8; --ink:#141a2e; --muted:#56607a;
-      --accent:#0f8f86; --accent2:#4a5bd8; --warn:#b45a00; --line:#dbe0ec; }
-  }
-  *{box-sizing:border-box}
-  body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,sans-serif}
-  a{color:var(--accent2)} a:hover{color:var(--accent)}
-  header{padding:56px 24px 32px;border-bottom:1px solid var(--line);
-    background:radial-gradient(1200px 400px at 10% -10%,rgba(90,209,200,.18),transparent),
-               radial-gradient(900px 400px at 100% 0%,rgba(139,156,255,.18),transparent)}
-  .wrap{max-width:1080px;margin:0 auto}
-  h1{font-size:2.3rem;line-height:1.15;margin:0 0 8px}
-  .sub{color:var(--muted);margin:0}
-  nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-  nav .wrap{display:flex;gap:18px;overflow-x:auto;padding:10px 24px;white-space:nowrap}
-  nav a{color:var(--muted);text-decoration:none;font-size:.92rem} nav a:hover{color:var(--ink)}
-  main{padding:8px 24px 64px}
-  section{margin-top:44px}
-  h2{font-size:1.5rem;margin:0 0 14px;display:flex;gap:10px;align-items:baseline}
-  h2 .n{color:var(--accent);font-variant-numeric:tabular-nums}
-  h3{font-size:1.08rem;margin:22px 0 8px}
-  .tldr{background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:12px;padding:18px 22px;margin-top:28px}
-  .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-top:20px}
-  .kpi{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px}
-  .kpi .v{font-size:1.6rem;font-weight:700;color:var(--accent)}
-  .kpi .l{color:var(--muted);font-size:.88rem}
-  table{width:100%;border-collapse:collapse;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:.94rem}
-  th,td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--line);vertical-align:top}
-  th{background:var(--panel2);font-weight:600}
-  tr:last-child td{border-bottom:0}
-  .bars{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin-top:14px}
-  .bar{display:grid;grid-template-columns:190px 1fr 70px;gap:12px;align-items:center;margin:8px 0;font-size:.9rem}
-  .bar .track{background:var(--panel2);border-radius:6px;height:14px;overflow:hidden}
-  .bar .fill{height:100%;background:linear-gradient(90deg,var(--accent),var(--accent2));border-radius:6px}
-  .bar .val{text-align:right;font-variant-numeric:tabular-nums;color:var(--muted)}
-  .chain{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:10px}
-  @media(max-width:820px){.chain{grid-template-columns:1fr 1fr}.bar{grid-template-columns:120px 1fr 60px}}
-  .layer{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px;position:relative}
-  .layer .tag{font-size:.75rem;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}
-  .layer b{display:block;margin:4px 0 6px}
-  .layer p{margin:0;font-size:.88rem;color:var(--muted)}
-  .pressure{margin-top:10px;padding:10px 14px;border:1px dashed var(--warn);border-radius:10px;color:var(--warn);font-size:.9rem}
-  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
-  .card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
-  .card h4{margin:0 0 6px;font-size:1rem}
-  .card .why{color:var(--muted);font-size:.9rem;margin:0 0 8px}
-  .card .links{font-size:.85rem}
-  .pill{display:inline-block;font-size:.72rem;padding:2px 8px;border-radius:999px;background:var(--panel2);color:var(--muted);margin-right:4px}
-  .pill.hot{background:rgba(90,209,200,.18);color:var(--accent)}
-  .callout{background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--accent2);border-radius:12px;padding:16px 20px;margin-top:18px}
-  ol li,ul li{margin:6px 0}
-  .muted{color:var(--muted)} small{color:var(--muted)}
-  footer{border-top:1px solid var(--line);padding:24px;color:var(--muted);font-size:.85rem}
+:root{
+  color-scheme: light;
+  --paper:#fbfcfd;
+  --ink:#102033;
+  --slate:#566174;
+  --rule:#dde2e9;
+  --wash:#eef3f9;
+  --s1:#257de0;   /* series 1 / accent: radar blue */
+  --s2:#f47230;   /* series 2 */
+  --s3:#00b894;   /* series 3 */
+  --pressure:#c2410c;
+  --sans:"Archivo",system-ui,sans-serif;
+  --serif:"Source Serif 4",Georgia,serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--paper);color:var(--ink);font:18px/1.7 var(--serif)}
+a{color:var(--s1);text-underline-offset:2px;text-decoration-thickness:1px}
+a:hover{color:var(--ink)}
+:focus-visible{outline:3px solid var(--s1);outline-offset:3px;border-radius:2px}
+
+h1,h2,h3,.sans{font-family:var(--sans)}
+h1{font-size:clamp(2.6rem,6vw,4.6rem);line-height:.98;font-weight:800;font-stretch:118%;letter-spacing:-.02em;margin:0 0 .5em}
+h2{font-size:clamp(1.6rem,3vw,2.2rem);line-height:1.1;font-weight:700;font-stretch:112%;letter-spacing:-.01em;margin:0 0 .6em}
+h3{font-size:1.1rem;font-weight:650;margin:1.6em 0 .4em}
+p{margin:0 0 1em}
+
+.page{max-width:1120px;margin:0 auto;padding:0 28px}
+.prose{max-width:680px}
+
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:56px;align-items:center;padding:72px 0 56px}
+.hero .lede{font-size:1.22rem;line-height:1.6;max-width:34em}
+.hero figure{margin:0}
+#fringes{width:100%;aspect-ratio:1/1;display:block;border-radius:50%;box-shadow:0 0 0 1px var(--rule)}
+.hero figcaption{font:13px/1.5 var(--sans);color:var(--slate);margin-top:14px;max-width:34em}
+.facts{display:flex;flex-wrap:wrap;gap:28px 40px;margin-top:32px;padding-top:24px;border-top:2px solid var(--ink)}
+.facts div{font:14px/1.4 var(--sans);color:var(--slate);max-width:13em}
+.facts b{display:block;font-size:1.9rem;line-height:1.1;font-weight:750;font-stretch:112%;color:var(--ink);margin-bottom:4px}
+@media(max-width:860px){.hero{grid-template-columns:1fr;gap:36px;padding-top:44px}.hero figure{max-width:420px}}
+
+.contents{font:15px/1.6 var(--sans);display:flex;flex-wrap:wrap;gap:6px 22px;padding:16px 0 0;color:var(--slate)}
+.contents a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--rule)}
+.contents a:hover{border-color:var(--s1)}
+
+section{padding:80px 0 8px}
+section + section{border-top:1px solid var(--rule);margin-top:64px}
+.kicker{font:600 15px/1.4 var(--sans);color:var(--s1);margin:0 0 10px}
+
+/* figures */
+figure.chart{margin:28px 0 8px}
+.chart svg{width:100%;height:auto;display:block;overflow:visible}
+.chart figcaption{font:13.5px/1.5 var(--sans);color:var(--slate);margin-top:10px;max-width:60em}
+.legend{display:flex;flex-wrap:wrap;gap:6px 22px;font:14px/1.4 var(--sans);color:var(--ink);margin:0 0 8px}
+.legend span{display:inline-flex;align-items:center;gap:8px}
+.sw{width:12px;height:12px;border-radius:50%;display:inline-block}
+.sw.ring{background:#fff;border:2.5px solid var(--s1)}
+.sw.solid{background:var(--ink)}
+svg text{font-family:var(--sans);fill:var(--ink)}
+svg .axis{font-size:13px;fill:var(--slate)}
+svg .grid{stroke:var(--rule);stroke-width:1}
+svg .lbl{font-size:13.5px}
+svg .lbl-strong{font-size:14px;font-weight:650}
+svg [data-tip]{cursor:default}
+svg [data-tip]:focus{outline:none}
+svg [data-tip]:focus-visible .hit, svg [data-tip]:hover .mk{stroke-width:3.5}
+
+details.data{font:14px/1.5 var(--sans);margin:10px 0 0}
+details.data summary{cursor:pointer;color:var(--slate)}
+table{border-collapse:collapse;width:100%;font:14.5px/1.45 var(--sans);margin-top:10px}
+th,td{text-align:left;padding:9px 12px 9px 0;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-weight:650;color:var(--slate);border-bottom:2px solid var(--ink)}
+td.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+
+/* tooltip */
+#tip{position:fixed;z-index:20;pointer-events:none;max-width:300px;background:var(--ink);color:#fff;font:13.5px/1.45 var(--sans);padding:10px 12px;border-radius:6px;opacity:0;transform:translateY(4px);transition:opacity .12s,transform .12s}
+#tip.on{opacity:1;transform:none}
+#tip b{display:block;font-weight:650;margin-bottom:2px}
+
+/* landscape */
+.landscape{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:28px;border-top:2px solid var(--ink)}
+.landscape > div{padding:18px 22px 10px 0}
+.landscape > div + div{padding-left:22px;border-left:1px solid var(--rule)}
+.landscape h3{margin:0 0 4px;font-size:1rem}
+.landscape .what{font:14px/1.45 var(--sans);color:var(--slate);margin:0 0 14px}
+.co{font:15px/1.45 var(--sans);padding:10px 0;border-top:1px solid var(--rule)}
+.co strong{font-weight:650}
+.co .own{color:var(--slate);font-size:13.5px}
+.co p{margin:3px 0 0;font-size:14px;color:var(--slate)}
+@media(max-width:820px){.landscape{grid-template-columns:1fr}.landscape > div + div{border-left:0;padding-left:0}}
+
+/* timeline */
+.tl{margin:28px 0 0}
+.tl svg{width:100%;height:auto;display:block}
+.tl-list{display:none;list-style:none;margin:24px 0 0;padding:0 0 0 20px;border-left:2px solid var(--ink)}
+.tl-list li{position:relative;font:15px/1.45 var(--sans);padding:0 0 16px}
+.tl-list li i{position:absolute;left:-28px;top:4px;width:13px;height:13px;border-radius:50%;border:2px solid var(--paper)}
+.tl-list li span{display:block;color:var(--slate);font-size:13px}
+@media(max-width:760px){.tl svg{display:none}.tl-list{display:block}}
+@media(max-width:760px){.chart.wide{overflow-x:auto;-webkit-overflow-scrolling:touch}.chart.wide svg{min-width:760px}.chart.wide figcaption::before{content:"Scroll sideways to see the full chart. ";font-weight:600}}
+/* small multiples */
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:8px}
+@media(max-width:700px){.pair{grid-template-columns:1fr}}
+
+.openings{display:grid;grid-template-columns:1fr 1fr;gap:4px 48px;margin-top:24px}
+.openings div{padding:14px 0;border-top:1px solid var(--rule);font:15px/1.5 var(--sans)}
+.openings strong{font-weight:650}
+.openings p{margin:4px 0 6px;color:var(--slate)}
+.openings .src{font-size:13.5px}
+@media(max-width:760px){.openings{grid-template-columns:1fr}}
+
+.bet{margin:40px 0 0;padding:26px 0 0;border-top:2px solid var(--ink);display:grid;grid-template-columns:200px 1fr;gap:24px}
+.bet h3{margin:0;font-size:1.15rem}
+.bet p{margin:0;font-size:1.1rem}
+@media(max-width:700px){.bet{grid-template-columns:1fr;gap:8px}}
+
+ol.risks{padding:0;margin:0;list-style:none;counter-reset:none}
+ol.risks li{display:grid;grid-template-columns:240px 1fr;gap:20px;padding:14px 0;border-top:1px solid var(--rule)}
+ol.risks strong{font:650 16px/1.4 var(--sans)}
+@media(max-width:700px){ol.risks li{grid-template-columns:1fr;gap:2px}}
+
+.reading{columns:2 320px;column-gap:48px;margin-top:20px}
+.reading div{break-inside:avoid;margin-bottom:24px;font:15px/1.6 var(--sans)}
+.reading h3{margin:0 0 6px;font-size:1rem}
+.reading ul{margin:0;padding-left:18px}
+
+footer{margin-top:80px;padding:28px 0 48px;border-top:1px solid var(--rule);font:13.5px/1.6 var(--sans);color:var(--slate)}
 </style>
 </head>
 <body>
-<header><div class="wrap">
-  <h1>InSAR Market Research</h1>
-  <p class="sub">Interferometric Synthetic Aperture Radar: industry landscape, structure, dynamics &amp; opportunities. As of December 2026.</p>
-  <div class="tldr">
-    <b>Summary.</b> InSAR is a real but <b>niche</b> industry, roughly a <b>$0.5–1B</b> market for services and software, growing about <b>8–12% a year</b>.
-    It sits between a well-funded, defence-driven <b>SAR satellite</b> sector and fragmented <b>engineering and geotechnical monitoring</b> buyers.
-    The technology works. Value is moving away from producing displacement maps, which are becoming a commodity through free data and open tools,
-    and toward <b>products for specific industries that turn ground-motion data into decisions</b> for insurers, infrastructure owners, miners and regulators.
+<div id="tip" role="tooltip"></div>
+
+<div class="page">
+
+<header class="hero">
+  <div>
+    <h1>The InSAR market</h1>
+    <p class="lede">Radar satellites can measure the ground rising or sinking by a few millimetres a year. The business built on that is small, real, and changing shape: satellite data is getting cheap, and the money is moving to whoever turns measurements into decisions.</p>
+    <div class="facts">
+      <div><b>$0.5–1B</b>core InSAR services and software market, 2025</div>
+      <div><b>8–12%</b>plausible yearly growth</div>
+      <div><b>€10B+</b>ICEYE valuation, June 2026, up 4× in six months</div>
+    </div>
+    <nav class="contents" aria-label="Contents">
+      <a href="#size">Market size</a><a href="#chain">Value chain</a><a href="#players">Players</a><a href="#money">Recent deals</a><a href="#shifts">What's shifting</a><a href="#openings">Openings</a><a href="#risks">Risks</a><a href="#reading">Further reading</a>
+    </nav>
   </div>
-  <div class="kpis">
-    <div class="kpi"><div class="v">$0.5–1B</div><div class="l">Est. 2025 InSAR services and software market (narrow definition)</div></div>
-    <div class="kpi"><div class="v">8–12%</div><div class="l">Plausible CAGR; analyst range 5–15%</div></div>
-    <div class="kpi"><div class="v">€10B+</div><div class="l">ICEYE valuation (Jun 2026): capital is flooding the data layer</div></div>
-    <div class="kpi"><div class="v">Free</div><div class="l">Sentinel-1, NISAR (global release Jul 2026), EGMS: the baseline product is getting cheaper</div></div>
-  </div>
-</div></header>
+  <figure>
+    <canvas id="fringes" width="640" height="640" aria-label="Simulated interferogram showing concentric colour fringes over a subsiding area"></canvas>
+    <figcaption>A simulated interferogram of ground subsiding over a pumped aquifer. Each full colour cycle is about 2.8&nbsp;cm of movement toward or away from the satellite at Sentinel-1's C-band wavelength. Speckled patches are where the signal decorrelates, as it does over water and vegetation.</figcaption>
+  </figure>
+</header>
 
-<nav><div class="wrap">
-  <a href="#size">1. Market size</a><a href="#chain">2. Value chain</a><a href="#players">3. Players</a>
-  <a href="#dynamics">4. Dynamics</a><a href="#opps">5. Opportunities</a><a href="#risks">6. Risks</a>
-  <a href="#deep">7. Deep-dive links</a><a href="#method">Method</a>
-</div></nav>
-
-<main><div class="wrap">
-
+<!-- 1. SIZE -->
 <section id="size">
-  <h2><span class="n">1</span> Is there an industry? How big?</h2>
-  <p>Yes. Estimates vary roughly 8× depending on whether a publisher counts only InSAR services and software or also SAR hardware and imagery.</p>
-  <div class="bars" role="img" aria-label="2025 InSAR market estimates by publisher">
-    <div class="bar"><span>Spherical Insights</span><div class="track"><div class="fill" style="width:13.2%"></div></div><span class="val">$0.57B</span></div>
-    <div class="bar"><span>Global Market Insights</span><div class="track"><div class="fill" style="width:17.4%"></div></div><span class="val">$0.75B</span></div>
-    <div class="bar"><span>Market Research Intellect</span><div class="track"><div class="fill" style="width:27.5%"></div></div><span class="val">$1.18B</span></div>
-    <div class="bar"><span>PMR (broad scope)</span><div class="track"><div class="fill" style="width:100%"></div></div><span class="val">$4.29B</span></div>
-    <small>2025 base-year estimates. Bar length is proportional to the largest estimate.</small>
+  <p class="kicker">Is there an industry?</p>
+  <h2>Yes, but estimates differ eightfold</h2>
+  <div class="prose">
+    <p>Four analyst houses put the 2025 market anywhere between $0.57B and $4.29B. The spread comes from scope: the low figures count InSAR processing and monitoring services; the high one appears to fold in SAR hardware and imagery sales.</p>
+    <p>For anyone selling InSAR products, the relevant number is the services and software layer, roughly <strong>$0.5–1B</strong>, shaded below.</p>
   </div>
-  <h3>Forecasts</h3>
-  <table>
-    <tr><th>Source</th><th>2025</th><th>Forecast</th></tr>
-    <tr><td><a href="https://www.gminsights.com/industry-analysis/interferometric-synthetic-aperture-radar-market">Global Market Insights</a></td><td>~$745M</td><td>~$848M (2026) → ~$2.31B by 2035</td></tr>
-    <tr><td><a href="https://www.sphericalinsights.com/reports/interferometric-synthetic-aperture-radar-insar-market">Spherical Insights</a></td><td>~$567M</td><td>~4.9% CAGR to 2035</td></tr>
-    <tr><td><a href="https://www.marketresearchintellect.com/product/insar-market/">Market Research Intellect</a></td><td>~$1.18B</td><td>$2.9B by 2035 (9.4% CAGR)</td></tr>
-    <tr><td><a href="https://pmarketresearch.com/worldwide-insar-market-research/">PMR</a></td><td>~$4.29B</td><td>$8.6B by 2032 (10.45% CAGR); likely includes SAR hardware</td></tr>
-  </table>
-  <p class="muted"><b>Reading:</b> treat the core InSAR services and analytics market as <b>about $0.5–1B</b>. The larger figures include satellites and raw imagery.</p>
+  <figure class="chart wide" id="fig-size">
+    <div class="legend"><span><i class="sw solid"></i>2025 estimate</span><span><i class="sw ring"></i>Publisher's forecast</span></div>
+    <svg viewBox="0 0 960 300" role="img" aria-labelledby="size-title"><title id="size-title">InSAR market estimates by publisher, 2025 and forecast</title></svg>
+    <figcaption>Market size in US dollars, billions. Spherical Insights' 2035 value is implied from its stated 4.94% CAGR. Hover or focus a point for details.</figcaption>
+    <details class="data"><summary>Show the data</summary>
+      <table>
+        <tr><th>Publisher</th><th>2025</th><th>Forecast</th><th>CAGR</th></tr>
+        <tr><td><a href="https://www.gminsights.com/industry-analysis/interferometric-synthetic-aperture-radar-market">Global Market Insights</a></td><td class="num">$0.745B</td><td class="num">$2.31B (2035)</td><td class="num">~12%</td></tr>
+        <tr><td><a href="https://www.sphericalinsights.com/reports/interferometric-synthetic-aperture-radar-insar-market">Spherical Insights</a></td><td class="num">$0.567B</td><td class="num">~$0.92B (2035, implied)</td><td class="num">4.94%</td></tr>
+        <tr><td><a href="https://www.marketresearchintellect.com/product/insar-market/">Market Research Intellect</a></td><td class="num">$1.18B</td><td class="num">$2.9B (2035)</td><td class="num">9.4%</td></tr>
+        <tr><td><a href="https://pmarketresearch.com/worldwide-insar-market-research/">PMR</a></td><td class="num">$4.29B</td><td class="num">$8.6B (2032)</td><td class="num">10.45%</td></tr>
+      </table>
+    </details>
+  </figure>
 </section>
 
+<!-- 2. CHAIN -->
 <section id="chain">
-  <h2><span class="n">2</span> How the industry is shaped</h2>
-  <div class="chain">
-    <div class="layer"><span class="tag">Layer 1a · Public data</span><b>Free satellite data</b><p>Sentinel-1 (ESA/Copernicus), NISAR (NASA–ISRO), ALOS (JAXA). Most commercial InSAR work is built on these.</p></div>
-    <div class="layer"><span class="tag">Layer 1b · Commercial data</span><b>SAR constellations</b><p>ICEYE, Capella (IonQ), Umbra, Synspective, Airbus TerraSAR-X/PAZ. Higher resolution, can be tasked on request, mostly funded by defence.</p></div>
-    <div class="layer"><span class="tag">Layer 2 · Processing</span><b>InSAR analytics specialists</b><p>TRE Altamira, 3vGeomatics, SkyGeo, Viridien, NGI/KSAT, Catalyst.earth. Proprietary processing methods (e.g. SqueeSAR) plus expert interpretation.</p></div>
-    <div class="layer"><span class="tag">Layer 3 · Vertical</span><b>Solutions &amp; end users</b><p>Mining, rail and roads, utilities, oil and gas, insurance, government. Engineers, asset owners, underwriters, agencies.</p></div>
+  <p class="kicker">How it is shaped</p>
+  <h2>Cheap data on one side, funded constellations on the other, a squeezed middle</h2>
+  <div class="prose">
+    <p>Raw radar images come from public missions (free) or commercial constellations (paid, taskable, high resolution). Specialists process them into ground-motion measurements. Value is then captured by whoever packages those measurements for a specific buyer.</p>
   </div>
-  <div class="pressure">⚠ Price pressure on Layer 2: free maps (<a href="https://sdi.eea.europa.eu/catalogue/srv/api/records/cc459e76-a40f-4b8e-9a66-6da4acbbf239">EGMS</a>, planned global CGGMS), open-source tools (ISCE, MintPy, SNAP, GMTSAR) and free NISAR data reduce what customers will pay for a generic displacement map.</div>
+  <figure class="chart wide">
+    <svg viewBox="0 0 960 330" role="img" aria-labelledby="chain-title">
+      <title id="chain-title">InSAR value chain from satellite data to end buyers</title>
+      <defs>
+        <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#102033"/></marker>
+        <marker id="arp" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c2410c"/></marker>
+      </defs>
+      <!-- funding bracket -->
+      <path d="M10 22 H220" stroke="#257de0" stroke-width="2"/>
+      <text x="10" y="14" class="lbl" fill="#257de0" style="fill:#257de0;font-weight:650">Most of the capital sits here</text>
+      <!-- data boxes -->
+      <rect x="10" y="40" width="210" height="104" rx="6" fill="#eef3f9" stroke="#102033" stroke-width="1.5"/>
+      <text x="26" y="68" class="lbl-strong">Commercial SAR</text>
+      <text x="26" y="90" class="lbl" style="fill:#566174">ICEYE, Capella (IonQ), Umbra,</text>
+      <text x="26" y="109" class="lbl" style="fill:#566174">Synspective, Airbus</text>
+      <text x="26" y="130" class="lbl" style="fill:#566174">Paid, sub-metre, taskable</text>
+      <rect x="10" y="168" width="210" height="104" rx="6" fill="#fff" stroke="#102033" stroke-width="1.5"/>
+      <text x="26" y="196" class="lbl-strong">Public missions</text>
+      <text x="26" y="218" class="lbl" style="fill:#566174">Sentinel-1, NISAR, ALOS</text>
+      <text x="26" y="237" class="lbl" style="fill:#566174">plus EGMS free maps</text>
+      <text x="26" y="258" class="lbl" style="fill:#566174">Free, global, regular revisit</text>
+      <!-- processing -->
+      <rect x="290" y="92" width="200" height="128" rx="6" fill="#fff" stroke="#102033" stroke-width="1.5"/>
+      <text x="306" y="120" class="lbl-strong">Processing</text>
+      <text x="306" y="142" class="lbl" style="fill:#566174">TRE Altamira, 3vGeomatics,</text>
+      <text x="306" y="161" class="lbl" style="fill:#566174">SkyGeo, Viridien, NGI/KSAT</text>
+      <text x="306" y="182" class="lbl" style="fill:#566174">Algorithms, expert</text>
+      <text x="306" y="201" class="lbl" style="fill:#566174">interpretation</text>
+      <!-- vertical -->
+      <rect x="560" y="92" width="190" height="128" rx="6" fill="#fff" stroke="#102033" stroke-width="2.5"/>
+      <text x="576" y="120" class="lbl-strong">Vertical products</text>
+      <text x="576" y="142" class="lbl" style="fill:#566174">Risk scores, alerts,</text>
+      <text x="576" y="161" class="lbl" style="fill:#566174">dashboards inside an</text>
+      <text x="576" y="182" class="lbl" style="fill:#566174">existing workflow</text>
+      <text x="576" y="203" class="lbl" style="fill:#102033;font-weight:650">Least crowded</text>
+      <!-- buyers -->
+      <text x="820" y="80" class="lbl-strong">Buyers</text>
+      <text x="820" y="106" class="lbl">Mining</text>
+      <text x="820" y="128" class="lbl">Rail and roads</text>
+      <text x="820" y="150" class="lbl">Utilities, pipelines</text>
+      <text x="820" y="172" class="lbl">Oil and gas, CCS</text>
+      <text x="820" y="194" class="lbl">Insurance</text>
+      <text x="820" y="216" class="lbl">Government</text>
+      <!-- flows -->
+      <path d="M220 92 C255 92 255 130 288 135" fill="none" stroke="#102033" stroke-width="1.5" marker-end="url(#ar)"/>
+      <path d="M220 220 C255 220 255 180 288 176" fill="none" stroke="#102033" stroke-width="1.5" marker-end="url(#ar)"/>
+      <path d="M490 156 H557" stroke="#102033" stroke-width="1.5" marker-end="url(#ar)"/>
+      <path d="M750 156 H805" stroke="#102033" stroke-width="1.5" marker-end="url(#ar)"/>
+      <!-- pressure -->
+      <path d="M220 250 C330 300 390 290 390 224" fill="none" stroke="#c2410c" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arp)"/>
+      <text x="300" y="316" class="lbl" style="fill:#c2410c;font-weight:600">Free maps and open-source tools push processing prices down</text>
+      <!-- market bracket -->
+      <path d="M290 246 V256 H750 V246" fill="none" stroke="#566174" stroke-width="1.2"/>
+      <text x="520" y="276" text-anchor="middle" class="lbl" style="fill:#566174">≈ $0.5–1B services and software market</text>
+    </svg>
+    <figcaption>Simplified. Several firms span layers. Capella now sells its own processed InSAR product, and Catalyst.earth sells both software and insurance analytics.</figcaption>
+  </figure>
 </section>
 
+<!-- 3. PLAYERS -->
 <section id="players">
-  <h2><span class="n">3</span> Key players &amp; recent moves</h2>
-  <table>
-    <tr><th>Company</th><th>Layer</th><th>Notes</th></tr>
-    <tr><td><b>ICEYE</b> (FI)</td><td>Data</td><td>Raised €450M in a Series F at a valuation above €10B (Jun 2026). ~$283M revenue in 2025; targets more than €1B in 2027; 60–70+ satellites; Rheinmetall JV. <a href="https://thenextweb.com/news/iceye-450m-series-f-10bn-valuation">TNW</a> · <a href="https://sacra.com/c/iceye/">Sacra</a> · <a href="https://satnews.com/2026/03/15/iceye-targets-e1-billion-revenue-threshold-as-defense-demand-drives-production-scaling/">SatNews</a></td></tr>
-    <tr><td><b>Capella Space</b> (US, now IonQ)</td><td>Data → analytics</td><td>Launched a taskable, automated, mm-scale InSAR service in May 2026. <a href="https://www.capellaspace.com/resources/capella-launches-taskable-insar-for-automated-millimeter-scale-earth-monitoring">Capella</a></td></tr>
-    <tr><td><b>Umbra</b> (US)</td><td>Data</td><td>Commercial resolution down to 16 cm; sells to analytics firms.</td></tr>
-    <tr><td><b>Synspective</b> (JP)</td><td>Data</td><td>Data framework agreement with Airbus (Jan 2026); targets 30 satellites; infrastructure risk in Asia. <a href="https://space-solutions.airbus.com/resources/news/various/airbus-complements-its-radar-portfolio/">Airbus</a></td></tr>
-    <tr><td><b>TRE Altamira</b> (IT/ES, CLS group)</td><td>Processing</td><td>Patented SqueeSAR processing; Airbus imagery framework agreement (Jun 2025); multi-satellite InSAR work. <a href="https://business.esa.int/projects/robust-scatterer-insar">ESA</a></td></tr>
-    <tr><td><b>3vGeomatics</b> (CA, Orica)</td><td>Processing / mining</td><td>Satellite monitoring for mine and tailings safety, part of Orica's digital solutions. <a href="https://www.orica.com/digital-solutions/geosolutions/3vgeomatics/satellite-monitoring">Orica</a></td></tr>
-    <tr><td><b>SkyGeo</b> (NL)</td><td>Processing</td><td>Infrastructure and asset monitoring in Europe and North America.</td></tr>
-    <tr><td><b>Viridien</b> (FR, ex-CGG)</td><td>Processing</td><td>Surface-deformation services for energy and resources. <a href="https://www.viridiengroup.com/index%2ephp/expertise/satellite-mapping/insar-satellite-monitoring">Viridien</a></td></tr>
-    <tr><td><b>NGI + KSAT "Inio"</b> (NO)</td><td>Processing</td><td>Joint satellite stability-monitoring service. <a href="https://ngi.no/en/research-and-consulting/instrumentation-container/remote-sensing-and-monitoring/monitoring-by-satellite">NGI</a> · <a href="https://ksat.no/earth-observation/-land-monitoring/insar">KSAT</a></td></tr>
-    <tr><td><b>Catalyst.earth</b> (CA)</td><td>Software / insurance</td><td>UrbanSAR for insurance underwriting and claims. <a href="https://catalyst.earth/?p=6446">Catalyst</a></td></tr>
-    <tr><td><b>Caelus Space</b> (IL)</td><td>AI vertical</td><td>$3M pre-seed; AI that predicts building and bridge instability; customers include an insurer and a reinsurer (Nov 2026). <a href="https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/">TechCrunch</a></td></tr>
-  </table>
-  <p class="muted">Longer list: <a href="https://www.transpireinsight.com/blogdetails/top-25-interferometric-synthetic-aperture-radar-companies">Top 25 InSAR companies (Transpire)</a></p>
+  <p class="kicker">Who is in it</p>
+  <h2>Specialists are being absorbed by bigger parents</h2>
+  <div class="prose"><p>The independent InSAR processor is becoming rarer. Explosives maker Orica owns 3vGeomatics, satellite-services group CLS owns TRE Altamira, and quantum-computing company IonQ bought Capella. Each parent brings either a customer channel or its own data supply.</p></div>
+  <div class="landscape">
+    <div>
+      <h3>Commercial data</h3>
+      <p class="what">Satellite operators. Defence buyers fund them; civil InSAR rides along.</p>
+      <div class="co"><strong>ICEYE</strong> <span class="own">Finland</span><p>60–70+ satellites, ~$283M revenue 2025, aims for €1B+ in 2027. <a href="https://sacra.com/c/iceye/">Sacra</a></p></div>
+      <div class="co"><strong>Capella Space</strong> <span class="own">US, owned by IonQ</span><p>Launched taskable, automated InSAR in May 2026. <a href="https://www.capellaspace.com/resources/capella-launches-taskable-insar-for-automated-millimeter-scale-earth-monitoring">Capella</a></p></div>
+      <div class="co"><strong>Umbra</strong> <span class="own">US</span><p>16&nbsp;cm commercial resolution, sells to analytics firms.</p></div>
+      <div class="co"><strong>Synspective</strong> <span class="own">Japan</span><p>Targets 30 satellites; infrastructure risk in Asia. <a href="https://space-solutions.airbus.com/resources/news/various/airbus-complements-its-radar-portfolio/">Airbus deal</a></p></div>
+    </div>
+    <div>
+      <h3>Processing</h3>
+      <p class="what">Turn image stacks into millimetre-scale motion maps. Expertise-heavy, price-pressured.</p>
+      <div class="co"><strong>TRE Altamira</strong> <span class="own">Italy/Spain, CLS group</span><p>Patented SqueeSAR technique; multi-satellite work. <a href="https://business.esa.int/projects/robust-scatterer-insar">ESA</a></p></div>
+      <div class="co"><strong>3vGeomatics</strong> <span class="own">Canada, Orica</span><p>Mine and tailings stability. <a href="https://www.orica.com/digital-solutions/geosolutions/3vgeomatics/satellite-monitoring">Orica</a></p></div>
+      <div class="co"><strong>SkyGeo</strong> <span class="own">Netherlands</span><p>Infrastructure and asset monitoring.</p></div>
+      <div class="co"><strong>Viridien</strong> <span class="own">France, formerly CGG</span><p>Energy and resources. <a href="https://www.viridiengroup.com/index%2ephp/expertise/satellite-mapping/insar-satellite-monitoring">Viridien</a></p></div>
+      <div class="co"><strong>NGI + KSAT "Inio"</strong> <span class="own">Norway</span><p>Joint stability service. <a href="https://ngi.no/en/research-and-consulting/instrumentation-container/remote-sensing-and-monitoring/monitoring-by-satellite">NGI</a></p></div>
+    </div>
+    <div>
+      <h3>Vertical products</h3>
+      <p class="what">Sell an answer to one buyer type. Smallest firms, fastest-growing interest.</p>
+      <div class="co"><strong>Catalyst.earth</strong> <span class="own">Canada</span><p>UrbanSAR for insurance underwriting and claims. <a href="https://catalyst.earth/?p=6446">Catalyst</a></p></div>
+      <div class="co"><strong>Caelus Space</strong> <span class="own">Israel</span><p>AI that flags building and bridge instability; an insurer and a reinsurer among first customers. <a href="https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/">TechCrunch</a></p></div>
+      <div class="co"><strong>ARKai</strong><p>Subsidence, oil and gas, CO₂ storage monitoring. <a href="https://www.populer.com/arkaisolutions-1221630/view">Profile</a></p></div>
+      <div class="co"><strong>VIGIL-EARTH</strong><p>Risk signals for insurers and infrastructure operators. <a href="https://vigil-website-mu.vercel.app/">Site</a></p></div>
+    </div>
+  </div>
+  <p class="sans" style="font-size:14px;color:var(--slate);margin-top:14px">Longer list: <a href="https://www.transpireinsight.com/blogdetails/top-25-interferometric-synthetic-aperture-radar-companies">Top 25 InSAR companies (Transpire Insight)</a></p>
 </section>
 
-<section id="dynamics">
-  <h2><span class="n">4</span> Key dynamics</h2>
-  <ol>
-    <li><b>The basic product is becoming a commodity.</b> EGMS publishes free, Europe-wide ground-motion maps. A <a href="https://isprs-archives.copernicus.org/articles/XLIX-B3-2026/1457/2026/">global Copernicus extension (CGGMS)</a> is planned. NISAR began a global release of processed data in July 2026 (<a href="https://www.earthdata.nasa.gov/s3fs-public/2026-07/arset-2026-nisar-part2.pdf">NASA ARSET</a>).</li>
-    <li><b>Defence spending pays for the data layer.</b> Sovereign intelligence demand funds SAR constellations, so civil InSAR gets cheaper, more frequent and higher-resolution imagery as a side effect.</li>
-    <li><b>Ownership is consolidating under bigger industrial parents.</b> Orica owns 3vGeomatics, CLS owns TRE Altamira and IonQ owns Capella. Processing know-how is being bought by companies that own a sales channel or a data source.</li>
-    <li><b>The hard part is now turning measurements into decisions.</b> Buyers want "this bridge, slope or pipeline segment needs attention", not millions of measurement points. Fitting into existing workflows and handling liability decide who wins.</li>
-    <li><b>Combining data from several satellites.</b> Mixing free, frequent imagery with commercial high-resolution and different radar bands (C, X, L, S) gives better accuracy and revisit. See the <a href="https://fringe2026.esa.int/wp-content/uploads/2026/07/Fringe2026_programmeAll.pdf">Fringe 2026 programme</a>.</li>
+<!-- 4. MONEY -->
+<section id="money">
+  <p class="kicker">The last 18 months</p>
+  <h2>Money flowed to satellites; free data got better</h2>
+  <div class="legend" style="margin-top:20px">
+    <span><i class="sw" style="background:var(--s1)"></i>Commercial data</span>
+    <span><i class="sw" style="background:var(--s2)"></i>Public data and services</span>
+    <span><i class="sw" style="background:var(--s3)"></i>Processing and vertical products</span>
+  </div>
+  <figure class="tl" id="timeline">
+    <svg viewBox="0 0 960 400" role="img" aria-label="Timeline of InSAR market events, June 2025 to November 2026"></svg>
+    <ol class="tl-list"></ol>
+  </figure>
+
+  <h3 style="margin-top:56px">One company shows the scale of defence-driven capital</h3>
+  <div class="pair">
+    <figure class="chart" style="margin:0">
+      <svg viewBox="0 0 440 250" id="fig-val" role="img" aria-label="ICEYE valuation: €2.4B in December 2025, over €10B in June 2026"></svg>
+      <figcaption>ICEYE valuation, € billions. Sources: <a href="https://www.spacedaily.com/reports/ICEYE_raises_EUR_150_million_to_expand_European_SAR_intelligence_capacity_999.html">Dec 2025 round</a>, <a href="https://thenextweb.com/news/iceye-450m-series-f-10bn-valuation">Jun 2026 Series F</a>.</figcaption>
+    </figure>
+    <figure class="chart" style="margin:0">
+      <svg viewBox="0 0 440 250" id="fig-rev" role="img" aria-label="ICEYE revenue: about 283 million US dollars in 2025, target over 1 billion euros in 2027"></svg>
+      <figcaption>ICEYE revenue: 2025 actual in US$ (<a href="https://sacra.com/c/iceye/">Sacra</a>) vs 2027 target in € (<a href="https://satnews.com/2026/03/15/iceye-targets-e1-billion-revenue-threshold-as-defense-demand-drives-production-scaling/">SatNews</a>). Currencies differ; read as order of magnitude.</figcaption>
+    </figure>
+  </div>
+  <div class="prose" style="margin-top:28px"><p>For comparison, the whole InSAR services market is about the size of ICEYE's 2025 revenue to roughly four times it. Capital is pooling in the data layer. That makes imagery cheaper and more frequent for everyone downstream.</p></div>
+</section>
+
+<!-- 5. SHIFTS -->
+<section id="shifts">
+  <p class="kicker">What's shifting</p>
+  <h2>Four forces reshaping the business</h2>
+  <div class="prose">
+    <h3>The basic product is turning into a commodity</h3>
+    <p>Europe's <a href="https://sdi.eea.europa.eu/catalogue/srv/api/records/cc459e76-a40f-4b8e-9a66-6da4acbbf239">Ground Motion Service</a> gives away continent-wide displacement maps. A <a href="https://isprs-archives.copernicus.org/articles/XLIX-B3-2026/1457/2026/">global version</a> is planned. NISAR started releasing global data in <a href="https://www.earthdata.nasa.gov/s3fs-public/2026-07/arset-2026-nisar-part2.pdf">July 2026</a>. Open-source tools such as ISCE, MintPy and SNAP lower the skill barrier further.</p>
+    <h3>Defence spending pays for the data layer</h3>
+    <p>Sovereign intelligence demand is funding constellation build-outs. Civil users get higher-resolution, more frequent imagery as a by-product.</p>
+    <h3>Ownership is consolidating</h3>
+    <p>Processing know-how is being bought by companies that own a channel or a data source, as with Orica, CLS and IonQ.</p>
+    <h3>Buyers want answers, not measurement points</h3>
+    <p>An engineer wants to know which bridge needs attention. Getting into the buyer's existing software, and settling who is liable when the satellite says "fine" and it isn't, now matters more than processing quality.</p>
+  </div>
+</section>
+
+<!-- 6. OPENINGS -->
+<section id="openings">
+  <p class="kicker">Where the opportunities are</p>
+  <h2>Insurance and infrastructure stand out</h2>
+  <div class="prose"><p>Each opening is placed by two questions: are buyers paying for this today, and is there room for someone new? Positions are our qualitative judgment from the evidence in this report, not measured data.</p></div>
+  <figure class="chart wide" id="fig-matrix">
+    <div class="legend">
+      <span><i class="sw" style="background:var(--s1)"></i>Established</span>
+      <span><i class="sw" style="background:var(--s2)"></i>Growing</span>
+      <span><i class="sw" style="background:var(--s3)"></i>Emerging</span>
+    </div>
+    <svg viewBox="0 0 960 520" role="img" aria-labelledby="mx-title"><title id="mx-title">Opportunity matrix: buyer readiness versus room for a new entrant</title></svg>
+    <figcaption>Hover or focus a point for the reasoning.</figcaption>
+  </figure>
+
+  <div class="openings">
+    <div><strong>Insurance and reinsurance</strong><p>Pricing subsidence risk and checking claims. Large budgets, clear return; the data is now cheap.</p><span class="src"><a href="https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/">Caelus Space</a>, <a href="https://business.esa.int/projects/insar4insurance">ESA InSAR4Insurance</a>, <a href="https://catalyst.earth/?p=6446">UrbanSAR</a></span></div>
+    <div><strong>Bridges and transport</strong><p>Ageing assets, pressure after collapses, screening whole networks at once.</p><span class="src"><a href="https://catalyst.earth/carola-bridge-collapse-insar-analysis/">Carola bridge analysis</a>, <a href="https://incubed.esa.int/portfolio/crossbandinsights/">CrossBandInsights</a></span></div>
+    <div><strong>Pipelines, utilities, rail</strong><p>Thousands of kilometres where ground sensors don't pay off.</p><span class="src"><a href="https://eo4society.esa.int/?p=24266">Hungary industrial case</a>, <a href="https://incubed.esa.int/portfolio/combine-insar/">COMBINE-InSAR</a></span></div>
+    <div><strong>Mining and tailings dams</strong><p>The most mature buyers, but incumbents (Orica/3vG, NGI) are entrenched.</p><span class="src"><a href="https://www.orica.com/digital-solutions/geosolutions/3vgeomatics/satellite-monitoring">3vGeomatics</a></span></div>
+    <div><strong>CO₂ storage, hydrogen, geothermal</strong><p>Regulators require proof that stored gas stays contained; surface uplift is visible to InSAR. Market is still forming.</p><span class="src"><a href="https://www.populer.com/arkaisolutions-1221630/view">ARKai</a></span></div>
+    <div><strong>Self-serve InSAR APIs</strong><p>Few trained InSAR specialists exist, so automation opens up the mid-market. Capella is already moving here.</p><span class="src"><a href="https://www.capellaspace.com/solution/insar">Capella InSAR</a></span></div>
+    <div><strong>Multi-satellite fusion</strong><p>Combining free and commercial data across radar bands for better revisit and accuracy. Technically hard, mostly research today.</p><span class="src"><a href="https://fringe2026.esa.int/wp-content/uploads/2026/07/Fringe2026_programmeAll.pdf">Fringe 2026</a></span></div>
+    <div><strong>Emerging markets</strong><p>Cities sinking from groundwater pumping, and infrastructure financed by development banks. Slow procurement.</p><span class="src"><a href="https://space-solutions.airbus.com/resources/news/various/airbus-complements-its-radar-portfolio/">Synspective × Airbus</a></span></div>
+  </div>
+
+  <div class="bet">
+    <h3>Where we'd place a bet</h3>
+    <p>A product for one industry that turns free and commercial InSAR into a risk score or alert, delivered inside software the buyer already uses, such as underwriting platforms or asset-management systems. Don't compete on processing quality or own satellites. Those positions are taken and need a lot of capital.</p>
+  </div>
+</section>
+
+<!-- 7. RISKS -->
+<section id="risks">
+  <p class="kicker">What could go wrong</p>
+  <h2>Risks</h2>
+  <ol class="risks">
+    <li><strong>Free public products</strong><span>EGMS, the planned global service and NISAR can wipe out a generic paid offering overnight.</span></li>
+    <li><strong>Buyer caution</strong><span>Engineers need ground-truth validation and clear liability before acting on satellite data.</span></li>
+    <li><strong>Long sales cycles</strong><span>12–24 months with utilities and government.</span></li>
+    <li><strong>Data cost</strong><span>Continuous high-resolution commercial tasking is still expensive.</span></li>
+    <li><strong>Defence-first capacity</strong><span>Constellation operators may prioritise sovereign customers when satellite time is scarce.</span></li>
   </ol>
 </section>
 
-<section id="opps">
-  <h2><span class="n">5</span> Where the opportunities are</h2>
-  <div class="cards">
-    <div class="card"><span class="pill hot">Top pick</span><h4>Insurance &amp; reinsurance</h4>
-      <p class="why">Pricing subsidence risk, checking claims, accumulation risk. Buyers have large budgets and a clear return on investment; data is now cheap.</p>
-      <div class="links"><a href="https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/">Caelus Space</a> · <a href="https://business.esa.int/projects/insar4insurance">ESA InSAR4Insurance</a> · <a href="https://catalyst.earth/?p=6446">Catalyst UrbanSAR</a> · <a href="https://vigil-website-mu.vercel.app/">VIGIL-EARTH</a></div></div>
-    <div class="card"><span class="pill hot">Top pick</span><h4>Bridges &amp; transport infrastructure</h4>
-      <p class="why">Ageing assets and pressure on owners after collapses. Continuous screening of whole networks.</p>
-      <div class="links"><a href="https://catalyst.earth/carola-bridge-collapse-insar-analysis/">Carola bridge collapse analysis</a> · <a href="https://incubed.esa.int/portfolio/crossbandinsights/">CrossBandInsights</a></div></div>
-    <div class="card"><span class="pill">Established</span><h4>Mining &amp; tailings dams</h4>
-      <p class="why">Global tailings safety standards push continuous monitoring; the most mature buyer segment.</p>
-      <div class="links"><a href="https://www.orica.com/digital-solutions/geosolutions/3vgeomatics/satellite-monitoring">3vGeomatics / Orica</a> · <a href="https://ngi.no/en/research-and-consulting/instrumentation-container/remote-sensing-and-monitoring/monitoring-by-satellite">NGI</a></div></div>
-    <div class="card"><span class="pill">Growing</span><h4>Pipelines, utilities, rail corridors</h4>
-      <p class="why">Thousands of km of linear assets where installing ground sensors is uneconomic.</p>
-      <div class="links"><a href="https://eo4society.esa.int/?p=24266">Industrial InSAR case study (Hungary)</a> · <a href="https://incubed.esa.int/portfolio/combine-insar/">ESA COMBINE-InSAR</a></div></div>
-    <div class="card"><span class="pill">Emerging</span><h4>CO₂ storage, hydrogen, geothermal</h4>
-      <p class="why">Regulators require proof that stored gas stays contained; surface uplift shows up in InSAR.</p>
-      <div class="links"><a href="https://www.populer.com/arkaisolutions-1221630/view">ARKai</a></div></div>
-    <div class="card"><span class="pill">Emerging</span><h4>AI-driven, self-service &amp; API products</h4>
-      <p class="why">Trained InSAR specialists are scarce; automation opens up the mid-market.</p>
-      <div class="links"><a href="https://www.capellaspace.com/resources/capella-launches-taskable-insar-for-automated-millimeter-scale-earth-monitoring">Capella taskable InSAR</a> · <a href="https://www.capellaspace.com/solution/insar">Capella InSAR</a></div></div>
-    <div class="card"><span class="pill">Emerging</span><h4>Multi-satellite / multi-band products</h4>
-      <p class="why">Combining free and commercial imagery for better revisit and accuracy.</p>
-      <div class="links"><a href="https://fringe2026.esa.int/wp-content/uploads/2026/07/Fringe2026_programmeAll.pdf">Fringe 2026</a> · <a href="https://business.esa.int/projects/robust-scatterer-insar">ESA Robust Scatterer InSAR</a></div></div>
-    <div class="card"><span class="pill">Geographic</span><h4>Emerging markets</h4>
-      <p class="why">Asia and LATAM: cities sinking from groundwater pumping, and infrastructure financed by development banks.</p>
-      <div class="links"><a href="https://space-solutions.airbus.com/resources/news/various/airbus-complements-its-radar-portfolio/">Synspective × Airbus</a></div></div>
+<!-- 8. READING -->
+<section id="reading">
+  <p class="kicker">Go deeper</p>
+  <h2>Further reading by topic</h2>
+  <div class="reading">
+    <div><h3>Market sizing</h3><ul>
+      <li><a href="https://www.gminsights.com/industry-analysis/interferometric-synthetic-aperture-radar-market">Global Market Insights</a></li>
+      <li><a href="https://www.sphericalinsights.com/reports/interferometric-synthetic-aperture-radar-insar-market">Spherical Insights</a></li>
+      <li><a href="https://www.marketresearchintellect.com/product/insar-market/">Market Research Intellect</a></li>
+      <li><a href="https://pmarketresearch.com/worldwide-insar-market-research/">PMR</a></li>
+      <li><a href="https://www.marketresearch.com/GlobalInfoResearch-v4117/Global-Interferometric-Synthetic-Aperture-Radar-43569671">GIR, 2026–2032</a></li></ul></div>
+    <div><h3>Public data and services</h3><ul>
+      <li><a href="https://sdi.eea.europa.eu/catalogue/srv/api/records/cc459e76-a40f-4b8e-9a66-6da4acbbf239">European Ground Motion Service</a></li>
+      <li><a href="https://isprs-archives.copernicus.org/articles/XLIX-B3-2026/1457/2026/">Towards a global ground motion service (ISPRS 2026)</a></li>
+      <li><a href="https://www.earthdata.nasa.gov/s3fs-public/2026-06/arset-2026-nisar-part1.pdf">NISAR training, part 1</a> and <a href="https://www.earthdata.nasa.gov/s3fs-public/2026-07/arset-2026-nisar-part2.pdf">part 2</a></li>
+      <li><a href="https://www.isro.gov.in/ISRO_HINDI/NISARS_Band_SAR_Data_Products_Release.html">ISRO S-band product release</a></li></ul></div>
+    <div><h3>Commercial constellations</h3><ul>
+      <li><a href="https://sacra.com/c/iceye/">Sacra on ICEYE and competitors</a></li>
+      <li><a href="https://iceye.com/newsroom/press-releases/iceye-leads-a-new-era-of-sovereign-intelligence-from-space-with-1b-funding-round">ICEYE funding announcement</a></li>
+      <li><a href="https://www.capellaspace.com/solution/insar">Capella InSAR</a></li>
+      <li><a href="https://space-solutions.airbus.com/newsroom/news/various/3v-geomatics-expands-radar-imagery-acquisition-program-with-airbus">3vGeomatics and Airbus</a></li></ul></div>
+    <div><h3>Insurance</h3><ul>
+      <li><a href="https://business.esa.int/projects/insar4insurance">ESA InSAR4Insurance</a></li>
+      <li><a href="https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/">Caelus Space (TechCrunch)</a></li>
+      <li><a href="https://catalyst.earth/?p=6446">Catalyst UrbanSAR</a></li></ul></div>
+    <div><h3>Infrastructure and industry</h3><ul>
+      <li><a href="https://incubed.esa.int/portfolio/crossbandinsights/">CrossBandInsights</a></li>
+      <li><a href="https://incubed.esa.int/portfolio/combine-insar/">COMBINE-InSAR</a></li>
+      <li><a href="https://eo4society.esa.int/?p=24266">Industrial monitoring in Hungary</a></li>
+      <li><a href="https://incubed.esa.int/portfolio/insarinsub2/">InSAR-InSub2</a></li></ul></div>
+    <div><h3>Research frontier</h3><ul>
+      <li><a href="https://fringe2026.esa.int/wp-content/uploads/2026/07/Fringe2026_programmeAll.pdf">ESA Fringe 2026 programme</a></li>
+      <li><a href="https://meetingorganizer.copernicus.org/EGU26/session/56641">EGU 2026 SAR hazards session</a></li>
+      <li><a href="https://isprs-annals.copernicus.org/articles/XI-3-2026/447/2026/isprs-annals-XI-3-2026-447-2026.pdf">ISPRS Annals 2026</a></li>
+      <li><a href="https://www.transpireinsight.com/blogdetails/top-25-interferometric-synthetic-aperture-radar-companies">Top 25 InSAR companies</a></li></ul></div>
   </div>
-  <div class="callout"><b>Where to place a bet:</b> build a product for one industry that turns free and commercial InSAR data into a <b>risk score or alert</b>
-  inside a workflow customers already use (underwriting systems, asset-management software, geotechnical dashboards). Avoid competing on processing quality or on owning satellites. Those positions are taken and need a lot of capital.</div>
 </section>
 
-<section id="risks">
-  <h2><span class="n">6</span> Risks</h2>
-  <ul>
-    <li><b>Free public products</b> (EGMS, CGGMS, NISAR) can wipe out the value of generic paid offerings.</li>
-    <li><b>Buyer caution:</b> engineers need ground-truth validation and clarity on liability before acting on satellite data.</li>
-    <li><b>Long sales cycles:</b> 12–24 months with utilities and government.</li>
-    <li><b>Commercial data cost:</b> continuous high-resolution tasking is still expensive.</li>
-    <li><b>Defence-first capacity:</b> constellation operators may prioritise sovereign customers when satellite capacity is tight.</li>
-  </ul>
-</section>
+<footer>
+  Desk research compiled in December 2026 from the sources linked throughout. Market-size figures come from paid analyst reports with incompatible scopes and should be read as directional. Some company, funding and customer details come from vendor pages or press coverage and were not independently verified. The hero image is a simulation, not real data.
+</footer>
+</div>
 
-<section id="deep">
-  <h2><span class="n">7</span> Deep-dive links by subcategory</h2>
-  <table>
-    <tr><th>Subcategory</th><th>Links</th></tr>
-    <tr><td>Market sizing reports</td><td><a href="https://www.gminsights.com/industry-analysis/interferometric-synthetic-aperture-radar-market">GMI</a> · <a href="https://www.sphericalinsights.com/reports/interferometric-synthetic-aperture-radar-insar-market">Spherical</a> · <a href="https://www.marketresearchintellect.com/product/insar-market/">MRI</a> · <a href="https://pmarketresearch.com/worldwide-insar-market-research/">PMR</a> · <a href="https://www.marketresearch.com/GlobalInfoResearch-v4117/Global-Interferometric-Synthetic-Aperture-Radar-43569671">GIR 2026–2032</a></td></tr>
-    <tr><td>Public data &amp; services</td><td><a href="https://sdi.eea.europa.eu/catalogue/srv/api/records/cc459e76-a40f-4b8e-9a66-6da4acbbf239">EGMS</a> · <a href="https://isprs-archives.copernicus.org/articles/XLIX-B3-2026/1457/2026/">CGGMS (ISPRS 2026)</a> · <a href="https://www.earthdata.nasa.gov/s3fs-public/2026-06/arset-2026-nisar-part1.pdf">NISAR ARSET pt.1</a> · <a href="https://www.earthdata.nasa.gov/s3fs-public/2026-07/arset-2026-nisar-part2.pdf">pt.2</a> · <a href="https://www.isro.gov.in/ISRO_HINDI/NISARS_Band_SAR_Data_Products_Release.html">ISRO S-band release</a></td></tr>
-    <tr><td>Commercial SAR constellations</td><td><a href="https://sacra.com/c/iceye/">Sacra: ICEYE &amp; competitors</a> · <a href="https://iceye.com/newsroom/press-releases/iceye-leads-a-new-era-of-sovereign-intelligence-from-space-with-1b-funding-round">ICEYE funding PR</a> · <a href="https://www.capellaspace.com/solution/insar">Capella InSAR</a> · <a href="https://space-solutions.airbus.com/newsroom/news/various/3v-geomatics-expands-radar-imagery-acquisition-program-with-airbus">3vG × Airbus</a></td></tr>
-    <tr><td>Research frontier</td><td><a href="https://fringe2026.esa.int/wp-content/uploads/2026/07/Fringe2026_programmeAll.pdf">ESA Fringe 2026</a> · <a href="https://meetingorganizer.copernicus.org/EGU26/session/56641">EGU26 SAR hazards session</a> · <a href="https://isprs-annals.copernicus.org/articles/XI-3-2026/447/2026/isprs-annals-XI-3-2026-447-2026.pdf">ISPRS Annals 2026</a></td></tr>
-    <tr><td>Insurance</td><td><a href="https://business.esa.int/projects/insar4insurance">InSAR4Insurance</a> · <a href="https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/">Caelus (TechCrunch)</a> · <a href="https://catalyst.earth/?p=6446">UrbanSAR</a></td></tr>
-    <tr><td>Infrastructure &amp; industry</td><td><a href="https://incubed.esa.int/portfolio/crossbandinsights/">CrossBandInsights</a> · <a href="https://incubed.esa.int/portfolio/combine-insar/">COMBINE-InSAR</a> · <a href="https://eo4society.esa.int/?p=24266">Hungary case study</a> · <a href="https://incubed.esa.int/portfolio/insarinsub2/">InSAR-InSub2</a></td></tr>
-    <tr><td>Company landscape</td><td><a href="https://www.transpireinsight.com/blogdetails/top-25-interferometric-synthetic-aperture-radar-companies">Top 25 InSAR companies</a></td></tr>
-  </table>
-</section>
+<script>
+(() => {
+const NS = "http://www.w3.org/2000/svg";
+const C = {ink:"#102033", slate:"#566174", rule:"#dde2e9", wash:"#eef3f9", s1:"#257de0", s2:"#f47230", s3:"#00b894"};
+const el = (tag, attrs = {}, parent) => {
+  const n = document.createElementNS(NS, tag);
+  for (const k in attrs) n.setAttribute(k, attrs[k]);
+  if (parent) parent.appendChild(n);
+  return n;
+};
+const txt = (parent, x, y, s, attrs = {}) => { const t = el("text", {x, y, ...attrs}, parent); t.textContent = s; return t; };
 
-<section id="method">
-  <h2><span class="n">·</span> Method &amp; caveats</h2>
-  <p class="muted">Desk research compiled December 2026 from web sources linked above. Market-size figures come from paid analyst reports with incompatible scopes; treat them as directional.
-  Some company, funding and customer details come from vendor pages or press coverage and were not independently verified.</p>
-</section>
+/* ---------- tooltip ---------- */
+const tip = document.getElementById("tip");
+const show = (node, x, y) => {
+  tip.innerHTML = node.getAttribute("data-tip");
+  tip.classList.add("on");
+  const w = tip.offsetWidth, h = tip.offsetHeight;
+  let left = x + 14, top = y - h - 12;
+  if (left + w > innerWidth - 8) left = x - w - 14;
+  if (top < 8) top = y + 18;
+  tip.style.left = left + "px"; tip.style.top = top + "px";
+};
+const hide = () => tip.classList.remove("on");
+document.addEventListener("pointermove", e => {
+  const n = e.target.closest && e.target.closest("[data-tip]");
+  n ? show(n, e.clientX, e.clientY) : hide();
+});
+document.addEventListener("focusin", e => {
+  const n = e.target.closest && e.target.closest("[data-tip]");
+  if (n) { const r = n.getBoundingClientRect(); show(n, r.left + r.width / 2, r.top); } else hide();
+});
+document.addEventListener("focusout", hide);
 
-</div></main>
-<footer><div class="wrap">InSAR Market Research · December 2026 · Prepared by Mika (Multica)</div></footer>
+/* ---------- hero interferogram ---------- */
+const cv = document.getElementById("fringes");
+const ctx = cv.getContext("2d");
+const N = 320;
+const off = document.createElement("canvas"); off.width = off.height = N;
+const octx = off.getContext("2d");
+const img = octx.createImageData(N, N);
+// deformation field in fringes (cycles): main subsidence bowl + secondary uplift + gentle orbital ramp
+const field = new Float32Array(N * N), coh = new Float32Array(N * N);
+let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+for (let j = 0; j < N; j++) for (let i = 0; i < N; i++) {
+  const x = i / N, y = j / N;
+  const r1 = Math.hypot(x - 0.47, (y - 0.55) * 1.15), r2 = Math.hypot(x - 0.76, y - 0.27);
+  const bowl = 9.5 / Math.pow(1 + (r1 / 0.16) ** 2, 1.5);
+  const up = -2.6 / Math.pow(1 + (r2 / 0.07) ** 2, 1.5);
+  const ramp = 0.9 * x + 0.4 * y;
+  field[j * N + i] = bowl + up + ramp;
+  // decorrelation: a meandering river band and a lake
+  const river = Math.abs(y - (0.84 + 0.05 * Math.sin(x * 9)));
+  const lake = Math.hypot(x - 0.15, y - 0.2);
+  coh[j * N + i] = Math.min(1, Math.max(0, (river - 0.015) / 0.03)) * Math.min(1, Math.max(0, (lake - 0.07) / 0.04));
+}
+const noise = new Float32Array(N * N).map(() => rnd());
+// cyclic colour map (classic interferogram rainbow), 256 entries
+const cmap = [];
+for (let k = 0; k < 256; k++) {
+  const h = k / 256 * 360, s = 0.78, l = 0.56;
+  const a = s * Math.min(l, 1 - l), f = n => { const q = (n + h / 30) % 12; return l - a * Math.max(-1, Math.min(q - 3, 9 - q, 1)); };
+  cmap.push([f(0) * 255, f(8) * 255, f(4) * 255]);
+}
+const draw = t => {
+  const d = img.data;
+  for (let p = 0; p < N * N; p++) {
+    const c = coh[p];
+    let ph = field[p] + t + (1 - c) * noise[p] * 6;
+    ph = ph - Math.floor(ph);
+    const [r, g, b] = cmap[(ph * 256) | 0];
+    const shade = 0.55 + 0.45 * c;
+    d[p * 4] = r * shade + 40 * (1 - c); d[p * 4 + 1] = g * shade + 40 * (1 - c); d[p * 4 + 2] = b * shade + 40 * (1 - c); d[p * 4 + 3] = 255;
+  }
+  octx.putImageData(img, 0, 0);
+  ctx.imageSmoothingEnabled = true;
+  ctx.drawImage(off, 0, 0, cv.width, cv.height);
+};
+const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+if (reduce) draw(0);
+else {
+  // one slow drift of the fringes, like stepping through the time series, then rest
+  const start = performance.now(), dur = 6000;
+  const step = now => {
+    const k = Math.min(1, (now - start) / dur);
+    const e = 1 - Math.pow(1 - k, 3);
+    draw(-e * 1.0);
+    if (k < 1) requestAnimationFrame(step);
+  };
+  requestAnimationFrame(step);
+}
+
+/* ---------- market size range chart ---------- */
+(() => {
+  const svg = document.querySelector("#fig-size svg");
+  const L = 230, R = 930, x = v => L + (v / 9) * (R - L);
+  const rows = [
+    {n:"Spherical Insights", a:0.567, b:0.918, yr:"2035", note:"implied from 4.94% CAGR"},
+    {n:"Global Market Insights", a:0.745, b:2.31, yr:"2035", note:"≈12% CAGR"},
+    {n:"Market Research Intellect", a:1.18, b:2.9, yr:"2035", note:"9.4% CAGR"},
+    {n:"PMR", a:4.29, b:8.6, yr:"2032", note:"10.45% CAGR; likely includes hardware"}
+  ];
+  // working band
+  el("rect", {x:x(0.5), y:20, width:x(1)-x(0.5), height:232, fill:C.wash}, svg);
+  txt(svg, x(1) + 8, 36, "Core services and software, $0.5–1B", {class:"lbl", style:`fill:${C.s1};font-weight:600`});
+  for (let v = 0; v <= 9; v++) {
+    el("line", {x1:x(v), x2:x(v), y1:20, y2:252, class:"grid"}, svg);
+    txt(svg, x(v), 274, "$" + v + "B", {class:"axis", "text-anchor":"middle"});
+  }
+  rows.forEach((r, i) => {
+    const y = 72 + i * 54;
+    txt(svg, 0, y + 5, r.n, {class:"lbl-strong"});
+    el("line", {x1:x(r.a), x2:x(r.b), y1:y, y2:y, stroke:C.slate, "stroke-width":2}, svg);
+    const g1 = el("g", {"data-tip":`<b>${r.n}</b>2025 estimate: $${r.a.toFixed(2)}B`, tabindex:0}, svg);
+    el("circle", {cx:x(r.a), cy:y, r:14, fill:"transparent", class:"hit"}, g1);
+    el("circle", {cx:x(r.a), cy:y, r:6.5, fill:C.ink, class:"mk"}, g1);
+    const g2 = el("g", {"data-tip":`<b>${r.n}</b>Forecast: $${r.b.toFixed(2)}B by ${r.yr}<br>${r.note}`, tabindex:0}, svg);
+    el("circle", {cx:x(r.b), cy:y, r:14, fill:"transparent", class:"hit"}, g2);
+    el("circle", {cx:x(r.b), cy:y, r:6.5, fill:"#fff", stroke:C.s1, "stroke-width":2.5, class:"mk"}, g2);
+    txt(svg, x(r.a), y - 13, "$" + r.a.toFixed(2) + "B", {class:"lbl", "text-anchor":"middle"});
+    const right = x(r.b) < 780;
+    txt(svg, right ? x(r.b) + 13 : x(r.b), right ? y + 5 : y - 13, `$${r.b.toFixed(2)}B by ${r.yr}`, {class:"lbl", "text-anchor": right ? "start" : "middle", style:`fill:${C.slate}`});
+  });
+})();
+
+/* ---------- timeline ---------- */
+(() => {
+  const root = document.getElementById("timeline");
+  const svg = root.querySelector("svg"), list = root.querySelector("ol");
+  const t0 = +new Date("2025-05-01"), t1 = +new Date("2026-12-20"), W = 940, X0 = 10;
+  const x = d => X0 + (new Date(d) - t0) / (t1 - t0) * W;
+  const RAIL = 200;
+  el("line", {x1:0, x2:960, y1:RAIL, y2:RAIL, stroke:C.ink, "stroke-width":2}, svg);
+  ["2025-06-01","2025-09-01","2025-12-01","2026-03-01","2026-06-01","2026-09-01","2026-12-01"].forEach(d => {
+    const m = new Date(d), xx = x(d);
+    el("line", {x1:xx, x2:xx, y1:RAIL - 5, y2:RAIL + 5, stroke:C.ink}, svg);
+    txt(svg, xx, RAIL + 20, m.toLocaleString("en", {month:"short", timeZone:"UTC"}), {class:"axis", "text-anchor":"middle"});
+  });
+  [["2026-01-01","2026"]].forEach(([d, s]) => {
+    const xx = x(d);
+    el("line", {x1:xx, x2:xx, y1:RAIL - 14, y2:RAIL + 14, stroke:C.ink, "stroke-width":2}, svg);
+    txt(svg, xx + 5, RAIL - 18, s, {class:"lbl-strong"});
+  });
+  txt(svg, X0, RAIL - 18, "2025", {class:"lbl-strong"});
+  const col = {data:C.s1, pub:C.s2, ana:C.s3};
+  // level: date baseline y; text lines follow at +18
+  const LV = {up2:30, up1:112, dn1:250, dn2:330};
+  const evs = [
+    {d:"2025-06-10", lab:"Jun 2025", l:["Airbus and TRE Altamira","sign a radar imagery deal"], c:"ana", lv:"up2", a:"s"},
+    {d:"2025-06-20", lab:"Jun 2025", l:["ICEYE gets €41M from","Business Finland"], c:"data", lv:"dn1", a:"s"},
+    {d:"2025-12-05", lab:"Dec 2025", l:["ICEYE raises €150M","at a €2.4B valuation"], c:"data", lv:"up1", a:"e"},
+    {d:"2026-01-27", lab:"Jan 2026", l:["Synspective and Airbus","sign a data agreement"], c:"data", lv:"dn1", a:"e"},
+    {d:"2026-02-15", lab:"Feb 2026", l:["Svalbard ground motion","service launches"], c:"pub", lv:"up1", a:"s"},
+    {d:"2026-05-04", lab:"May 2026", l:["Capella (IonQ) launches","taskable InSAR"], c:"data", lv:"dn2", a:"e"},
+    {d:"2026-06-09", lab:"Jun 2026", l:["ICEYE Series F:","€450M at €10B+"], c:"data", lv:"up1", a:"s"},
+    {d:"2026-07-15", lab:"Jul 2026", l:["NISAR global data","release begins"], c:"pub", lv:"dn1", a:"s"},
+    {d:"2026-11-30", lab:"Nov 2026", l:["Caelus Space raises $3M;","insurers are early customers"], c:"ana", lv:"up2", a:"e"}
+  ];
+  const kind = {data:"Commercial data", pub:"Public data and services", ana:"Processing and vertical products"};
+  evs.forEach(e => {
+    const xx = x(e.d), y0 = LV[e.lv], up = e.lv.startsWith("up");
+    const last = y0 + 18 * e.l.length;
+    el("line", {x1:xx, x2:xx, y1: up ? last - 8 : y0 - 16, y2:RAIL, stroke:C.rule, "stroke-width":1.5}, svg);
+    const g = el("g", {"data-tip":`<b>${e.lab}</b>${e.l.join(" ")}<br>${kind[e.c]}`, tabindex:0}, svg);
+    el("circle", {cx:xx, cy:RAIL, r:14, fill:"transparent", class:"hit"}, g);
+    el("circle", {cx:xx, cy:RAIL, r:7, fill:col[e.c], stroke:"#fbfcfd", "stroke-width":2, class:"mk"}, g);
+    const tx = e.a === "s" ? xx + 7 : xx - 7, anchor = e.a === "s" ? "start" : "end";
+    txt(svg, tx, y0, e.lab, {class:"axis", "text-anchor":anchor});
+    e.l.forEach((s, i) => txt(svg, tx, y0 + 18 * (i + 1), s, {class:"lbl", "text-anchor":anchor}));
+    const li = document.createElement("li");
+    li.innerHTML = `<i style="background:${col[e.c]}"></i><span>${e.lab}</span>${e.l.join(" ")}`;
+    list.appendChild(li);
+  });
+})();
+/* ---------- ICEYE small multiples ---------- */
+const bars = (id, data, max, unit) => {
+  const svg = document.getElementById(id);
+  const B = 200, T = 30, h = v => (v / max) * (B - T);
+  [0, max / 2, max].forEach(v => {
+    el("line", {x1:40, x2:430, y1:B - h(v), y2:B - h(v), class:"grid"}, svg);
+    txt(svg, 32, B - h(v) + 4, unit(v), {class:"axis", "text-anchor":"end"});
+  });
+  data.forEach((d, i) => {
+    const cx = 120 + i * 200, w = 96, hh = h(d.v);
+    const g = el("g", {"data-tip":`<b>${d.k}</b>${d.full}`, tabindex:0}, svg);
+    // rounded top, square base
+    const r = 4, x0 = cx - w / 2, y0 = B - hh;
+    el("path", {d:`M${x0} ${B} V${y0 + r} Q${x0} ${y0} ${x0 + r} ${y0} H${x0 + w - r} Q${x0 + w} ${y0} ${x0 + w} ${y0 + r} V${B} Z`,
+      fill: d.target ? "#fff" : C.s1, stroke: C.s1, "stroke-width": d.target ? 2 : 0, "stroke-dasharray": d.target ? "6 4" : "", class:"mk"}, g);
+    txt(svg, cx, y0 - 9, d.lbl, {class:"lbl-strong", "text-anchor":"middle"});
+    txt(svg, cx, B + 22, d.k, {class:"axis", "text-anchor":"middle"});
+  });
+  el("line", {x1:40, x2:430, y1:B, y2:B, stroke:C.ink, "stroke-width":1}, svg);
+};
+bars("fig-val", [
+  {k:"Dec 2025", v:2.4, lbl:"€2.4B", full:"€150M round led by General Catalyst"},
+  {k:"Jun 2026", v:10, lbl:"€10B+", full:"€450M Series F led by General Atlantic"}
+], 10, v => "€" + v + "B");
+bars("fig-rev", [
+  {k:"2025 actual", v:0.283, lbl:"$283M", full:"Reported revenue, US dollars (Sacra)"},
+  {k:"2027 target", v:1.0, lbl:"€1B+", full:"Company target, euros; dashed = not yet achieved", target:true}
+], 1, v => v === 0 ? "0" : (v < 1 ? (v * 1000) + "M" : v + "B"));
+
+/* ---------- opportunity matrix ---------- */
+(() => {
+  const svg = document.querySelector("#fig-matrix svg");
+  const L = 90, R = 930, T = 20, B = 450;
+  const x = v => L + (v - 1) / 4 * (R - L), y = v => B - (v - 1) / 4 * (B - T);
+  // quadrant wash for the target zone
+  el("rect", {x:x(3), y:y(5), width:x(5) - x(3), height:y(3) - y(5), fill:C.wash}, svg);
+  txt(svg, x(5) - 12, y(5) + 24, "Best near-term openings", {class:"lbl", "text-anchor":"end", style:`fill:${C.s1};font-weight:600`});
+  txt(svg, x(1) + 12, y(5) + 24, "Early bets", {class:"lbl", style:`fill:${C.slate}`});
+  txt(svg, x(5) - 12, y(1) - 12, "Crowded", {class:"lbl", "text-anchor":"end", style:`fill:${C.slate}`});
+  for (let v = 1; v <= 5; v++) {
+    el("line", {x1:x(v), x2:x(v), y1:T, y2:B, class:"grid"}, svg);
+    el("line", {x1:L, x2:R, y1:y(v), y2:y(v), class:"grid"}, svg);
+  }
+  el("line", {x1:L, x2:R, y1:B, y2:B, stroke:C.ink}, svg);
+  el("line", {x1:L, x2:L, y1:T, y2:B, stroke:C.ink}, svg);
+  txt(svg, L, B + 26, "Fewer paying buyers", {class:"axis"});
+  txt(svg, R, B + 26, "More paying buyers", {class:"axis", "text-anchor":"end"});
+  txt(svg, (L + R) / 2, B + 52, "Are buyers paying for this today?", {class:"lbl-strong", "text-anchor":"middle"});
+  const yl = txt(svg, 0, 0, "Room for a new entrant", {class:"lbl-strong", "text-anchor":"middle", transform:`translate(40 ${(T + B) / 2}) rotate(-90)`});
+  txt(svg, 0, 0, "Less", {class:"axis", "text-anchor":"start", transform:`translate(66 ${B}) rotate(-90)`});
+  txt(svg, 0, 0, "More", {class:"axis", "text-anchor":"end", transform:`translate(66 ${T}) rotate(-90)`});
+  const col = {e:C.s1, g:C.s2, m:C.s3};
+  const pts = [
+    {n:"Insurance and reinsurance", px:3.3, py:4.6, s:"g", why:"Insurers and reinsurers are already paying early startups; few specialised products exist."},
+    {n:"Bridges and transport", px:3.7, py:4.0, s:"g", why:"Collapses create pressure on owners; network-wide screening is an unmet need."},
+    {n:"Pipelines, utilities, rail", px:3.9, py:3.2, s:"g", why:"Long linear assets where ground sensors don't pay off; slow procurement."},
+    {n:"Mining and tailings", px:4.6, py:1.6, s:"e", why:"Most mature buyers, but Orica/3vGeomatics and NGI/KSAT are entrenched."},
+    {n:"CO₂, hydrogen, geothermal", px:1.9, py:3.9, s:"m", why:"Rules on proving stored gas stays contained are coming; few providers yet."},
+    {n:"Self-serve InSAR APIs", px:2.6, py:3.3, s:"m", why:"Opens the mid-market; Capella (IonQ) is moving in."},
+    {n:"Multi-satellite fusion", px:2.4, py:2.2, s:"m", why:"Technically hard; incumbents like TRE Altamira lead the research."},
+    {n:"Emerging markets", px:1.6, py:3.0, s:"m", why:"Large subsidence problems, but slow, development-bank procurement."}
+  ];
+  const stage = {e:"Established", g:"Growing", m:"Emerging"};
+  pts.forEach(p => {
+    const cx = x(p.px), cy = y(p.py);
+    const g = el("g", {"data-tip":`<b>${p.n}</b>${stage[p.s]}. ${p.why}`, tabindex:0}, svg);
+    el("circle", {cx, cy, r:16, fill:"transparent", class:"hit"}, g);
+    el("circle", {cx, cy, r:8, fill:col[p.s], stroke:"#fff", "stroke-width":2, class:"mk"}, g);
+    const left = p.px > 4.3;
+    txt(svg, left ? cx - 14 : cx + 14, cy + 5, p.n, {class:"lbl", "text-anchor": left ? "end" : "start"});
+  });
+})();
+})();
+</script>
 </body>
 </html>
